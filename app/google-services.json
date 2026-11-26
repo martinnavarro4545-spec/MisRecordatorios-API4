@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "924066798943",
+    "project_id": "apprecordatorios-57121",
+    "storage_bucket": "apprecordatorios-57121.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924066798943:android:a590dd1e73705d785e2aea",
+        "android_client_info": {
+          "package_name": "com.example.app_recordatorios"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRJzaMN7pyvXYiRJJe9ahMnVhhHx_hG-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
